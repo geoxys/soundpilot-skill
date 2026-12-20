@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "perso_pop_2mes",
+      "name": "Pop — Mon groove 2 mesures",
+      "styles": ["pop"],
+      "signature": "4/4",
+      "stepsPerBar": 16,
+      "bars": 2,
+      "bpm": 104,
+      "lanes": {
+        "kick":      "X.......X.x.....X.......X...X...",
+        "snare":     "....X.......X.......X.......X..o",
+        "closedHat": "x.x.x.x.x.x.x.x.x.x.x.x.x.x.x...",
+        "openHat":   "..............................x."
+      },
+      "fill": {
+        "kick":      "X.......X.......",
+        "snare":     "....X.......xxXX",
+        "tomMid":    "........x.x.....",
+        "closedHat": "x.x.x.x.x.x....."
+      }
+    }
+  ]
+}

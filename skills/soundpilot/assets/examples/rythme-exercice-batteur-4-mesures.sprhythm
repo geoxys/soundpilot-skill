@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "perso_exo_subdivisions",
+      "name": "Exercice — Noires, croches, doubles (4 mes.)",
+      "styles": ["ecole", "rock"],
+      "signature": "4/4",
+      "stepsPerBar": 16,
+      "bars": 4,
+      "bpm": 80,
+      "lanes": {
+        "kick":      "X.......X.......X.......X.......X.......X.......X.......X.......",
+        "snare":     "....X.......X.......X.......X.......X.......X.......X.......X...",
+        "closedHat": "x...x...x...x...x.x.x.x.x.x.x.x.xxxxxxxxxxxxxxxxx.x.x.x.x.x.x...",
+        "crash":     "X...............................................................",
+        "openHat":   "..............................................................x."
+      },
+      "fill": {
+        "kick":      "X...............",
+        "snare":     "....X...xxxxXXXX",
+        "tomHi":     "..x.............",
+        "tomLo":     "......x........."
+      }
+    }
+  ]
+}

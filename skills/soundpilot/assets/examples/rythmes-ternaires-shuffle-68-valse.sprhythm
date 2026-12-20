@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "patterns": [
+    {
+      "id": "perso_ballade_68",
+      "name": "Ballade 6/8 — Slow",
+      "styles": ["ballad", "pop"],
+      "signature": "6/8",
+      "stepsPerBar": 12,
+      "bars": 1,
+      "bpm": 90,
+      "lanes": {
+        "kick":      "X.......x...",
+        "snare":     "......X...o.",
+        "closedHat": "x.x.x.x.x.x."
+      },
+      "fill": {
+        "kick":      "X...........",
+        "snare":     "......X.xxXx",
+        "tomMid":    "..x.x.......",
+        "closedHat": "x..........."
+      }
+    },
+    {
+      "id": "perso_shuffle_texas",
+      "name": "Shuffle — Texas",
+      "styles": ["blues", "shuffle"],
+      "signature": "4/4",
+      "stepsPerBar": 12,
+      "bars": 1,
+      "bpm": 112,
+      "lanes": {
+        "kick":      "X.....X..o..",
+        "snare":     "...X.....X..",
+        "closedHat": "x.xx.xx.xx.x"
+      },
+      "fill": {
+        "kick":      "X.....X.....",
+        "snare":     "...X....xXxx",
+        "tomLo":     "......x.x...",
+        "closedHat": "x.xx.x......"
+      }
+    },
+    {
+      "id": "perso_valse_musette",
+      "name": "Valse musette",
+      "styles": ["waltz"],
+      "signature": "3/4",
+      "stepsPerBar": 12,
+      "bars": 1,
+      "bpm": 170,
+      "lanes": {
+        "kick":      "X...........",
+        "snare":     "....o...o...",
+        "closedHat": "....x...x..."
+      },
+      "fill": {
+        "kick":      "X...........",
+        "snare":     "....x...xXxx",
+        "closedHat": "....x......."
+      }
+    }
+  ]
+}

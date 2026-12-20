@@ -1,0 +1,36 @@
+{
+  "name": "Pop I-V-vi-IV en Do",
+  "bpm": 104,
+  "patternID": "pop_basic",
+  "kit": "acoustic",
+  "soundFont": "GeneralUser-GS",
+  "variant": "base",
+  "swing": 0.12,
+  "autoBreakBars": 8,
+  "loopProgram": true,
+  "endProgramWithFill": false,
+  "program": [],
+  "accompEnabled": true,
+  "accompInstrument": "piano",
+  "accompVariation": 0,
+  "accompPhrasing": "popOneThree",
+  "accompProgression": {
+    "loopBars": 4,
+    "chords": [
+      { "root": 0, "quality": "maj" },
+      { "root": 7, "quality": "maj" },
+      { "root": 9, "quality": "min" },
+      { "root": 5, "quality": "maj" }
+    ]
+  },
+  "rhythmVolume": 0.9,
+  "accompVolume": 0.8,
+  "accompFX": {
+    "modMode": 0,
+    "delayOn": false,
+    "reverbType": 1,
+    "reverbMix": 20
+  },
+  "launchHit": "crash",
+  "introStyle": "count"
+}

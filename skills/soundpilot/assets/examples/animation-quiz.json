@@ -1,0 +1,30 @@
+{
+  "comment": "Animation / quiz : des sons courts au clavier (touches 1-0) ou au pédalier. Les bips sont embarqués ; les pads « library » se garnissent dans l'app (Bibliothèque de sons). Fabriqué par scripts/make_sbpack.py.",
+  "name": "Quiz du vendredi",
+  "info": "Habillage sonore d'un quiz ou d'une animation : des sons courts au clavier (touches 1 à 9, 0 pour le silence) ou au pédalier. Les bips (pads 1 à 4) sont déjà dans le soundboard ; les autres sons se posent dans l'app (⚙ du pad › Bibliothèque de sons).\n\n— Jeu —\n1 · Bonne réponse (touche 1) — bip montant ; coupe les autres sons en cours.\n2 · Faux ! (2) — buzzer grave ; coupe les autres sons en cours.\n3 · Top départ (3) — trois bips.\n4 · Fin du temps (4) — un son qui descend.\n5 · Applaudissements (5), 6 · Roulement (6), 7 · Victoire (7), 8 · Trombone triste (8) — sons à poser depuis la bibliothèque.\n9 · Attente (tic-tac) (9) — tic-tac en boucle pendant que les joueurs réfléchissent ; re-appui pour l'arrêter.\n10 · Silence (0) — coupe net tous les sons ; il ne relance jamais rien.\nA · Voix d'annonce — effet « radio » sur le micro de l'animateur ; re-appui pour le couper.\nZ · Volume des sons — clic : plus fort ; appui long : moins fort.",
+  "bpm": 120,
+  "banks": [
+    {
+      "name": "Jeu",
+      "pads": {
+        "1":  {"type": "oneShot", "label": "Bonne réponse", "key": "1", "exclusive": true,
+               "tone": {"wave": "sine", "freq": 1320, "endFreq": 1760, "seconds": 0.35, "volume": 0.7}},
+        "2":  {"type": "oneShot", "label": "Faux !", "key": "2", "exclusive": true,
+               "tone": {"wave": "square", "freq": 140, "seconds": 0.7, "volume": 0.6}},
+        "3":  {"type": "oneShot", "label": "Top départ", "key": "3",
+               "tone": {"wave": "sine", "freq": 880, "seconds": 0.12, "repeat": 3, "gap": 0.35, "volume": 0.7}},
+        "4":  {"type": "oneShot", "label": "Fin du temps", "key": "4",
+               "tone": {"wave": "triangle", "freq": 660, "endFreq": 220, "seconds": 1.2, "volume": 0.8}},
+        "5":  {"type": "oneShot", "label": "Applaudissements", "key": "5", "library": "Intro groupe › Applaudissements"},
+        "6":  {"type": "oneShot", "label": "Roulement", "key": "6", "library": "Intro groupe › Roulement + cymbale"},
+        "7":  {"type": "oneShot", "label": "Victoire", "key": "7", "library": "Animation / Jeux › Jingle victoire"},
+        "8":  {"type": "oneShot", "label": "Trombone triste", "key": "8", "library": "Animation / Jeux › Trombone triste"},
+        "9":  {"type": "loop", "label": "Attente (tic-tac)", "key": "9", "library": "Animation / Jeux › Tic-tac compte à rebours", "instant": true},
+        "10": {"type": "oneShot", "label": "Silence", "key": "0", "silence": true,
+               "led": {"on": "red", "off": "red"}},
+        "A":  {"type": "voicePick", "label": "Voix d'annonce", "preset": "voice-broadcast"},
+        "Z":  {"type": "volLooper", "label": "Volume des sons"}
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "soundpilot",
+  "owner": { "name": "SoundSetGo" },
+  "plugins": [
+    {
+      "name": "soundpilot",
+      "source": "./",
+      "description": "User assistant for SoundSetGo (Mac, iPad, Windows): how-to, audio troubleshooting, and importable effect presets, drum grooves, backing tracks and soundboards."
+    }
+  ]
+}

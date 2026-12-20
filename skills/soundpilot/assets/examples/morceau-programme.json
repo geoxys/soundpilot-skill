@@ -1,0 +1,36 @@
+{
+  "comment": "Un morceau joué de bout en bout par le Programme : la structure (intro, couplet, refrain…) est dans \"program\". Fabriqué par scripts/make_sbpack.py.",
+  "name": "Mon morceau",
+  "info": "Un morceau guitare + voix à 96 BPM, joué de bout en bout : « Tout relancer » (pad 1) compte 1, 2, 3, 4, puis la batterie, les sons de guitare, la voix et la boucle s'allument et changent tout seuls. Il reste à jouer, à chanter et à bouger la pédale au refrain.\n\nPour démarrer : déclare la guitare ET le micro dans « Entrées & Sorties » (sans eux, la voix éteindrait la guitare), accorde-toi (A), puis appuie sur 1. Un autre appui arrête tout.\n\n— Les pads —\n1 · Départ / Arrêt — lance le morceau, ou l'arrête.\n2 · Boucle couplet — enregistrée pendant le 1er couplet, rejouée au refrain et au 2e couplet.\n3 · Doublage — une seconde guitare joue avec toi.\n4 · Batterie — rythme pop, avec une fin au dernier refrain.\n5 · Clair — couplets.\n6 · Disto — refrains.\n7 · Voix — la voix et son effet.\n8 · Boost — plus fort pour le solo.\n9 · Annuler — défait la dernière prise.\n10 · Enregistrer — enregistre tout ce qui joue.\nA · Accordeur.\nZ · Tap tempo — pour un autre tempo, avant de partir.\n\nPour jouer sans le programme : capsule « PROGRAMME », interrupteur sur OFF ; chaque pad marche alors à la main.\n\nLes lignes de la fenêtre « Programmation » :",
+  "bpm": 96,
+  "signature": "4/4",
+  "banks": [
+    {
+      "name": "Morceau",
+      "pads": {
+        "1": {"type": "stopAll", "label": "Départ / Arrêt"},
+        "2": {"type": "loopGuitar", "label": "Boucle couplet", "patterns": 2},
+        "3": {"type": "doubleGuitar", "label": "Doublage"},
+        "4": {"type": "rhythm", "label": "Batterie", "groove": "pop_basic", "kit": "gs", "settings": {"tempoLaunch": "cycle", "tempoStop": "cycle"}},
+        "5": {"type": "fxPick", "label": "Clair", "preset": "clapton-clean"},
+        "6": {"type": "fxPick", "label": "Disto", "preset": "acdc"},
+        "7": {"type": "voicePick", "label": "Voix", "preset": "voice-warm"},
+        "8": {"type": "boost", "label": "Boost"},
+        "9": {"type": "undoLoop", "label": "Annuler"},
+        "10": {"type": "record", "label": "Enregistrer"},
+        "A": {"type": "tuner", "label": "Accordeur"},
+        "Z": {"type": "tapTempo", "label": "Tap tempo"}
+      }
+    }
+  ],
+  "program": {
+    "countIn": "bar",
+    "sections": [
+      {"name": "Intro", "bars": 2, "play": ["@4", "@5"]},
+      {"name": "Couplet 1", "bars": 4, "play": ["@4", "@5", "@7"], "record": ["@2"], "ending": "fill"},
+      {"name": "Refrain 1", "bars": 4, "play": ["@2", "@4", "@6", "@7"], "version": "refrain", "doubling": true, "pedal": "cryBaby"},
+      {"name": "Couplet 2", "bars": 4, "play": ["@2", "@4", "@5", "@7"], "ending": "fill"},
+      {"name": "Refrain 2", "bars": 4, "play": ["@2", "@4", "@6", "@7"], "version": "refrain", "doubling": true, "boost": true, "ending": "end"}
+    ]
+  }
+}

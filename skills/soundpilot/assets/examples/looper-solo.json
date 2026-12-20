@@ -1,0 +1,38 @@
+{
+  "comment": "Live looping solo (guitare + voix) : face normale = sons de base, boucles, clic et batterie ; face B = compléments. Fabriqué par scripts/make_sbpack.py.",
+  "name": "Looper solo",
+  "info": "Live looping en solo, guitare + voix, à 96 BPM, sur un pattern de 4 mesures. La face normale construit le morceau ; la Face B (pad Z) ajoute des couleurs, sans couper les boucles qui tournent.\n\nPour démarrer :\n1) Appuie sur 5 (son de guitare) et sur 6 (voix). Sans eux, on ne t'entend pas et la boucle peut être vide.\n2) Appuie sur 7 (Clic : il s'affiche PRÊT), puis sur 2 (Boucle 1 : REC EN ATTENTE).\n3) Appuie sur 1. Après un décompte « 1, 2, 3, 4 », joue 4 mesures : la boucle tourne ensuite toute seule.\n\n— Face normale —\n1 · Départ / Arrêt — rien ne joue : décompte, puis lance le pattern et les pads prêts ; quelque chose joue : arrête tout et s'en souvient. Tes sons 5 et 6 restent allumés. Jaune à l'arrêt : aucune entrée n'est allumée, appuie sur 5 ou 6.\n2 · Boucle 1 (maîtresse) — enregistre 4 mesures de guitare puis les rejoue ; elle donne leur longueur aux autres. Un appui l'arrête ou la relance.\n3 · Boucle 2 — une autre partie de guitare : un appui, et la prise part au pattern suivant.\n4 · Chœurs — boucle de voix (micro), pareil.\nSur ces trois pads : double appui = ajouter une couche par-dessus ; appui long = vider.\n5 · Sons guitare — un appui : son clair ; puis crunch, puis solo, et retour au clair. Double appui : le précédent ; appui long : couper.\n6 · Voix chaude — un appui allume le micro avec son effet, un autre le coupe.\n7 · Clic — baguettes, pour ton casque seulement (voir plus bas).\n8 · Batterie — rythme pop ; part et s'arrête au pattern, avec une intro.\n9 · Annuler — défait la dernière prise ou couche ; appui long : refaire.\n10 · Enregistrer — 1er appui : enregistre tout ce qui joue ; 2e appui : arrêt, la fenêtre s'ouvre pour garder la prise.\nA · Accordeur — s'ouvre par-dessus ; ta guitare est coupée, les boucles continuent.\nZ · Face B — passe d'une face à l'autre.\n\n— Face B (couleurs) —\n2 · Delay + réverb — les ajoute au son de guitare en cours, sans en changer.\n3 · Boost solo — plus fort pour le solo ; un autre appui le coupe.\n4 · Break / pause / fin — sur la batterie : appui court = break, double = pause, long = fin.\n5 · Guitare nue — sans effet, pour comparer.\n6 · Harmonie — la voix avec une tierce au-dessus.\n7 · Tap tempo — tape 4 fois au tempo voulu, avant la première boucle.\n8 · Au hasard — un son de guitare tiré au hasard à chaque appui.\n1, 9, 10, A et Z — comme sur la face normale.\n\nÀ régler une fois : déclare la guitare ET le micro dans « Entrées & Sorties » (sans eux, allumer la voix éteint la guitare, et l'inverse). Règle aussi le retour casque pour le clic (bouton « Monitor » en haut du soundboard) ; sans lui, le clic sort avec les autres sons.",
+  "bpm": 96,
+  "signature": "4/4",
+  "cycleBars": 4,
+  "looperMode": "sync",
+  "primaryLoopPad": "A:2",
+  "banks": [
+    {
+      "name": "Live",
+      "pads": {
+        "1": {"type": "stopAll", "label": "Départ / Arrêt", "settings": {"countInStart": true}},
+        "2": {"type": "loopGuitar", "label": "Boucle 1 (maîtresse)", "gestures": {"double": "overdub"}},
+        "3": {"type": "loopGuitar", "label": "Boucle 2", "gestures": {"double": "overdub"}},
+        "4": {"type": "loopVoice", "label": "Chœurs", "gestures": {"double": "overdub"}},
+        "5": {"type": "fxCycle", "label": "Sons guitare", "cycle": ["clapton-clean", "acdc", "gnr-sweetchild"]},
+        "6": {"type": "voicePick", "label": "Voix chaude", "preset": "voice-warm"},
+        "7": {"type": "metronome", "label": "Clic", "click": "sticks", "settings": {"outputBus": "monitor"}},
+        "8": {"type": "rhythm", "label": "Batterie", "groove": "pop_basic", "kit": "gs", "settings": {"tempoLaunch": "cycle", "tempoStop": "cycle", "tempoIntro": true}},
+        "9": {"type": "undoLoop", "label": "Annuler"},
+        "10": {"type": "record", "label": "Enregistrer"},
+        "A": {"type": "tuner", "label": "Accordeur"},
+        "Z": {"type": "faceB", "label": "Face B"}
+      },
+      "faceB": {
+        "2": {"type": "fxBonus", "label": "Delay + réverb", "bonus": ["delay", "reverb"]},
+        "3": {"type": "boost", "label": "Boost solo"},
+        "4": {"type": "rhythmControl", "label": "Break / pause / fin"},
+        "5": {"type": "fxBypass", "label": "Guitare nue"},
+        "6": {"type": "voicePick", "label": "Harmonie", "preset": "voice-harm-third-up"},
+        "7": {"type": "tapTempo", "label": "Tap tempo"},
+        "8": {"type": "fxRandom", "label": "Au hasard"}
+      }
+    }
+  ]
+}
