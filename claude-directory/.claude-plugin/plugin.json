@@ -3,6 +3,7 @@
   "displayName": "SoundSetGo",
   "version": "1.4.1",
   "description": "User assistant for SoundSetGo, the music app for Mac, iPad and Windows: explains every module, troubleshoots audio, and creates files ready to import (effect presets, drum grooves, backing tracks, soundboards).",
+  "icon": ".claude-plugin/icon.png",
   "author": {
     "name": "SoundSetGo"
   },

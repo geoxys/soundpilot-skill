@@ -3,8 +3,20 @@
   "displayName": "SoundSetGo",
   "version": "1.4.1",
   "description": "User assistant for SoundSetGo, the music app for Mac, iPad and Windows: explains every module, troubleshoots audio, and creates files ready to import (effect presets, drum grooves, backing tracks, soundboards).",
-  "author": { "name": "SoundSetGo" },
+  "icon": ".claude-plugin/icon.png",
+  "author": {
+    "name": "SoundSetGo"
+  },
   "repository": "https://github.com/geoxys/soundpilot-skill",
   "license": "LicenseRef-SoundSetGo-Proprietary",
-  "keywords": ["music", "guitar", "effects", "looper", "soundboard", "drums", "live", "rehearsal"]
+  "keywords": [
+    "music",
+    "guitar",
+    "effects",
+    "looper",
+    "soundboard",
+    "drums",
+    "live",
+    "rehearsal"
+  ]
 }
