@@ -1,0 +1,38 @@
+SoundSetGo Skill — Proprietary License
+Copyright (c) 2026 SoundSetGo. All rights reserved.
+
+This license covers the SoundSetGo skill: every file of this folder, including the reference texts, the scripts and the
+data files (the "Skill").
+
+1. What you may do. You may download, install and use the Skill, free of charge and unmodified, in an AI assistant, for
+   personal or professional purposes, to use SoundSetGo. This includes letting the assistant read the files, run the
+   scripts and make the temporary copies it needs to do so.
+
+2. Your files. The files the Skill helps you create (effect presets, rhythms, backing tracks, chord charts,
+   soundboards) are yours, without restriction.
+
+3. What you may not do, without prior written permission:
+   a. modify, translate, adapt or create a derivative work of the Skill or of any part of it;
+   b. publish, redistribute, sell, rent, lend or sublicense the Skill, modified or not — share a link to the official
+      repository or release instead;
+   c. include the Skill or any part of it in another product, skill, plugin, service or data set;
+   d. remove or alter this notice;
+   e. use the Skill, its files or the answers obtained with it to reverse engineer, decompile or reconstruct SoundSetGo,
+      its sound library, its sound processing or its file formats, to extract its data in bulk, or to build or train a
+      competing product or model, except to the extent that applicable law expressly allows it despite this restriction.
+
+4. Ownership. The Skill is licensed, not sold. All rights not expressly granted are reserved. The name "SoundSetGo"
+   is not licensed.
+
+5. Termination. This license ends automatically if you break it; you must then delete every copy of the Skill.
+
+6. No warranty. The Skill is provided "as is", without warranty of any kind. To the extent permitted by law, the
+   copyright holder is not liable for any damage arising from its use.
+
+---
+
+Licence propriétaire — résumé en français (seul le texte anglais ci-dessus fait foi) : tu peux installer et utiliser
+la skill gratuitement, telle quelle, dans un assistant IA, pour te servir de SoundSetGo ; les fichiers qu'elle t'aide
+à créer t'appartiennent. Sans accord écrit, interdiction de la modifier, de la traduire, de la redistribuer, de la
+vendre, de l'intégrer à un autre produit, ou de s'en servir pour la rétro-ingénierie de SoundSetGo ou pour recopier sa
+banque de sons. Fournie sans garantie.
